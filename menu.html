@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee House | Меню</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">☕ Coffee House</a>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="about.html">О нас</a>
+    </nav>
+</header>
+
+<section class="page-title">
+    <h1>Наше меню</h1>
+    <p>Выбери свой любимый напиток</p>
+</section>
+
+<section class="menu-section">
+
+    <div class="categories">
+        <button class="category active" data-category="all">Все</button>
+        <button class="category" data-category="coffee">Кофе</button>
+        <button class="category" data-category="tea">Чай</button>
+        <button class="category" data-category="dessert">Десерты</button>
+    </div>
+
+    <div class="menu-grid">
+
+        <div class="product" data-category="coffee">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Капучино">
+            <h3>Капучино</h3>
+            <p>Нежный кофе с молочной пенкой</p>
+            <strong>1200 ₸</strong>
+            <button class="add-cart" data-name="Капучино" data-price="1200">В корзину</button>
+        </div>
+
+        <div class="product" data-category="coffee">
+            <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600" alt="Латте">
+            <h3>Латте</h3>
+            <p>Кофе с большим количеством молока</p>
+            <strong>1400 ₸</strong>
+            <button class="add-cart" data-name="Латте" data-price="1400">В корзину</button>
+        </div>
+
+        <div class="product" data-category="coffee">
+            <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=600" alt="Американо">
+            <h3>Американо</h3>
+            <p>Классический чёрный кофе</p>
+            <strong>1000 ₸</strong>
+            <button class="add-cart" data-name="Американо" data-price="1000">В корзину</button>
+        </div>
+
+        <div class="product" data-category="tea">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600" alt="Зелёный чай">
+            <h3>Зелёный чай</h3>
+            <p>Ароматный и освежающий чай</p>
+            <strong>800 ₸</strong>
+            <button class="add-cart" data-name="Зелёный чай" data-price="800">В корзину</button>
+        </div>
+
+        <div class="product" data-category="tea">
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=600" alt="Чёрный чай">
+            <h3>Чёрный чай</h3>
+            <p>Классический горячий напиток</p>
+            <strong>700 ₸</strong>
+            <button class="add-cart" data-name="Чёрный чай" data-price="700">В корзину</button>
+        </div>
+
+        <div class="product" data-category="dessert">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Шоколадный торт">
+            <h3>Шоколадный торт</h3>
+            <p>Нежный десерт с шоколадом</p>
+            <strong>1600 ₸</strong>
+            <button class="add-cart" data-name="Шоколадный торт" data-price="1600">В корзину</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="cart-section">
+
+    <h2>🛒 Корзина заказов</h2>
+
+    <div id="cart-items">Корзина пока пуста</div>
+
+    <h3>Итого: <span id="total">0</span> ₸</h3>
+
+    <button id="clear-cart" class="btn" type="button">
+        Очистить корзину
+    </button>
+
+    <div class="checkout">
+        <h2>Оформление заказа</h2>
+        <p>Заполни данные, чтобы оформить заказ.</p>
+
+        <form id="order-form">
+
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Твоё имя"
+                required
+                minlength="2"
+            >
+
+            <input
+                type="tel"
+                id="customer-phone"
+                placeholder="Номер телефона"
+                required
+                pattern="[+0-9() -]{10,20}"
+                title="Введите корректный номер телефона"
+            >
+
+            <button type="submit" class="btn">
+                Оформить заказ
+            </button>
+
+        </form>
+
+        <div id="order-success" class="success-message" hidden>
+            <span>✓</span>
+            <h3>Заказ успешно оформлен!</h3>
+            <p id="success-text"></p>
+            <p>Спасибо, что выбрали Coffee House ☕</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Coffee House. Все права защищены.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
